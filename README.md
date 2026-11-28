@@ -78,10 +78,12 @@ The project does not use JavaScript, external APIs, or frameworks.
 A student completes the 16-question SAT Reading & Writing diagnostic and submits their answers.
 # Example Output:
 The student's score and performance by topic are saved and displayed under their profile.
+
 ![SAT Reading and Writing Progress] (docs/reading-writing-progress.png)
 
 ## System Diagram
-![SAT Prep Platform System Diagram] (docs/rsystem-diagram.png)
+
+[SAT Prep Platform System Diagram] (docs/system-diagram.png)
 
 
 The website connects to SatServer, which handles browser requests and directs them to the appropriate Java classes. QuizHandler manages regular quizzes, while AdaptiveTestHandler and AdaptiveTest manage the full-length adaptive test. Questions are loaded from local text files, and student results are saved using Java file I/O.
