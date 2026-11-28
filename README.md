@@ -79,7 +79,7 @@ A student completes the 16-question SAT Reading & Writing diagnostic and submits
 # Example Output:
 The student's score and performance by topic are saved and displayed under their profile.
 
-![SAT Reading and Writing Progress] (docs/reading-writing-progress.png)
+![SAT Reading and Writing Progress](docs/reading-writing-progress.png)
 
 ## System Diagram
 
