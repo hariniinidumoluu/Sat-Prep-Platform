@@ -79,11 +79,11 @@ A student completes the 16-question SAT Reading & Writing diagnostic and submits
 # Example Output:
 The student's score and performance by topic are saved and displayed under their profile.
 
-![SAT Reading and Writing Progress](docs/reading-writing-progress.png)
+<img src="docs/reading-writing-progress.png" alt="SAT Reading and Writing Progress" width="400">
 
 ## System Diagram
 
-![SAT Prep Platform System Diagram](docs/System-Diagram.png)
+<img src="docs/System%20Diagram.png" alt="SAT Prep Platform System Diagram" width="400">
 
 
 The website connects to SatServer, which handles browser requests and directs them to the appropriate Java classes. QuizHandler manages regular quizzes, while AdaptiveTestHandler and AdaptiveTest manage the full-length adaptive test. Questions are loaded from local text files, and student results are saved using Java file I/O.
