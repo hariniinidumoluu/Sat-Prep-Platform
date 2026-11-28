@@ -83,7 +83,7 @@ The student's score and performance by topic are saved and displayed under their
 
 ## System Diagram
 
-[SAT Prep Platform System Diagram] (docs/system-diagram.png)
+[SAT Prep Platform System Diagram](docs/system-diagram.png)
 
 
 The website connects to SatServer, which handles browser requests and directs them to the appropriate Java classes. QuizHandler manages regular quizzes, while AdaptiveTestHandler and AdaptiveTest manage the full-length adaptive test. Questions are loaded from local text files, and student results are saved using Java file I/O.
