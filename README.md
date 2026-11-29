@@ -88,10 +88,6 @@ The student's score and performance by topic are saved and displayed under their
 
 The website connects to SatServer, which handles browser requests and directs them to the appropriate Java classes. QuizHandler manages regular quizzes, while AdaptiveTestHandler and AdaptiveTest manage the full-length adaptive test. Questions are loaded from local text files, and student results are saved using Java file I/O.
 
-## Testing & Project Status
-
-The original MVP has been implemented and tested for diagnostic quizzes, topic practice, targeted practice, grading, and saved progress. V2.0 adds full-length adaptive SAT practice tests, which were developed on a separate feature branch and merged into main. The six question banks have been reviewed. Final testing of the merged version and setup instructions from a fresh clone is still pending.
-
 ## Video Demo
 
 [Watch My CS 193 Final Project Walkthrough](https://youtu.be/TrySj5C9Sz8)
