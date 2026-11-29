@@ -1,11 +1,23 @@
 import java.io.*;
 import java.util.ArrayList;
 
+/**
+ * Saves and loads student quiz results using a local text file.
+ */
 public class ProgressStore {
     /**
-     * Adds a completed quiz without deleting previous results.
+     * Saves a completed quiz without overwriting previous results.
+     * Prevents the same quiz attempt from being saved twice.
      */
     public static void save(QuizResult result) throws IOException {
+        for (QuizResult previous : load()) {
+            if (previous.getUsername().equals(result.getUsername())
+                    && previous.getSubject().equals(result.getSubject())
+                    && previous.getMode().equals(result.getMode())
+                    && previous.getDate().equals(result.getDate())) {
+                return;
+            }
+        }
         File folder = new File("data");
         if (!folder.isDirectory() && !folder.mkdir()) {
             throw new IOException("Could not create the data folder.");
@@ -35,7 +47,7 @@ public class ProgressStore {
         }
     }
     /**
-     * Reads the saved quiz results into a list.
+     * Reads the saved quiz results and checks that the stored scores are valid.
      */
     public static ArrayList<QuizResult> load() throws IOException {
         ArrayList<QuizResult> results = new ArrayList<>();
@@ -92,7 +104,7 @@ public class ProgressStore {
         return results;
     }
     /**
-     * Checks that the next line exists before using it.
+     * Reads the next line and checks that the file is not incomplete.
      */
     private static String readField(BufferedReader reader) throws IOException {
         String line = reader.readLine();
