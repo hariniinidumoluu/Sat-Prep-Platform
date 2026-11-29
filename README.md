@@ -26,10 +26,10 @@ Many students struggle to prepare for the SAT because high-quality tutoring and 
 - [x] Save student scores and progress using Java file I/O.
 - [x] Add a full-length adaptive SAT test as the Schedule feature.
 - [x] Develop V2.0 on a separate feature branch and merge it into main. 
-- [ ] Test the website, fix bugs, and finalize the README.
-- [ ] Update the system diagram to include V2.0.
-- [ ] Test the setup instructions from a fresh clone.
-- [ ] Record and link the final video walkthrough.
+- [x] Test the website, fix bugs, and finalize the README.
+- [x] Update the system diagram to include V2.0.
+- [x] Test the setup instructions from a fresh clone.
+- [x] Record and link the final video walkthrough.
 
 ## Future Improvements
 - [ ] Make the website look and feel more like the actual digital SAT.
@@ -92,6 +92,6 @@ The website connects to SatServer, which handles browser requests and directs th
 
 The original MVP has been implemented and tested for diagnostic quizzes, topic practice, targeted practice, grading, and saved progress. V2.0 adds full-length adaptive SAT practice tests, which were developed on a separate feature branch and merged into main. The six question banks have been reviewed. Final testing of the merged version and setup instructions from a fresh clone is still pending.
 
-## Demo
+## Video Demo
 
-Final 3–4 minute video walkthrough pending.
+[Watch My CS 193 Final Project Walkthrough](https://youtu.be/TrySj5C9Sz8)
